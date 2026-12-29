@@ -3,259 +3,153 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Jobs Station × Better Explainer — Daily Hiring Dispatches &amp; Prep Vault</title>
-  <meta name="description" content="Official consolidated hub for AI Jobs Station & Better Explainer — Daily verified job apply links, interview prep PDFs, and visual tech explainers." />
+  <title>AI Jobs Station &amp; Better Explainer — Daily Job Links &amp; Prep PDFs</title>
+  <meta name="description" content="Official public hub for AI Jobs Station & Better Explainer. Daily verified job apply links, downloadable preparation PDFs, and clear tech videos." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
 
-  <!-- LIVE STATION TICKER -->
-  <div class="ticker-bar" aria-label="Live station updates">
-    <div class="ticker-track">
-      <span><i class="ticker-dot"></i>STATION DISPATCH LIVE // DAILY VERIFIED APPLY LINKS</span>
-      <span>AI JOBS STATION: 3 NEW DROPS TODAY (TCS AI • CAPGEMINI • MICROSOFT INTERN)</span>
-      <span>FREE PREP VAULT: ATS RESUME BLUEPRINT + TOP 75 DSA PATTERNS + AI/LLM DOSSIER</span>
-      <span>BETTER EXPLAINER: NEW 3D VISUAL BREAKDOWNS ON YOUTUBE &amp; INSTAGRAM</span>
-    </div>
-  </div>
-
-  <!-- STICKY HEADER -->
   <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-lockup" href="index.html">
-        <div class="brand-mark">AJS</div>
-        <div class="brand-text">
-          <strong>AI Jobs Station</strong>
-          <span>× Better Explainer Hub</span>
-        </div>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">AJ</span>
+        <span>
+          <span class="brand-name">AI Jobs Station</span>
+          <span class="brand-sub">&amp; Better Explainer</span>
+        </span>
       </a>
-
-      <nav class="nav-links" aria-label="Primary navigation">
+      <nav class="nav-links" aria-label="Main navigation">
         <a class="nav-link active" href="index.html">Daily Jobs</a>
-        <a class="nav-link" href="prep.html">Prep Vault (PDFs)</a>
-        <a class="nav-link" href="#reels">Reels &amp; Videos</a>
-        <a class="nav-link nav-explainer" href="explainer.html">Better Explainer ↗</a>
-        <button id="toggle-saved-btn" class="saved-pill" title="Filter by your saved jobs">
-          ★ Saved (<span data-saved-count>0</span>)
-        </button>
+        <a class="nav-link" href="prep.html">Prep PDFs</a>
+        <a class="nav-link" href="explainer.html">Better Explainer</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO: STATION DISPATCH -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="kicker-row">
-          <span class="chip chip-live"><span class="pulse-dot"></span> DAILY DROP ACTIVE</span>
-          <span class="chip">INSTAGRAM + YOUTUBE HUB</span>
-          <span class="chip chip-cobalt">2 CHANNELS • 1 STATION</span>
-        </div>
-        <h1>
-          Every daily <span class="highlight-signal">AI &amp; Tech job link</span>, prep PDF, and explainer — one station.
-        </h1>
-        <p class="hero-lead">
-          Came from our Instagram Reel or YouTube Short? Skip the broken bio links. Grab today's verified apply portals, download zero-fluff preparation dossiers, and watch <strong>Better Explainer</strong> visual breakdowns in one place.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#dispatch-board">View Today's Jobs ↓</a>
-          <a class="btn btn-dark" href="prep.html">Open Prep PDFs</a>
-          <a class="btn btn-cobalt" href="explainer.html">Better Explainer</a>
-        </div>
-      </div>
-
-      <!-- RIGHT TELEMETRY BOARD -->
-      <aside class="station-card" aria-label="Station live telemetry">
-        <div class="station-card-header">
-          <span>SIGNAL // LIVE BOARD</span>
-          <span id="last-updated-stamp">UPDATED TODAY</span>
-        </div>
-        <div class="stat-grid">
-          <div class="stat-box">
-            <strong id="stat-today-jobs">3</strong>
-            <span>Dropped Today</span>
+  <main>
+    <!-- CLEAN HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="pill-row">
+            <span class="pill pill-live"><span class="live-dot"></span><span id="updated-label">Updated Daily</span></span>
+            <span class="pill">Instagram &amp; YouTube Official Hub</span>
           </div>
-          <div class="stat-box">
-            <strong id="stat-total-jobs">7</strong>
-            <span>Active Apply Links</span>
-          </div>
-          <div class="stat-box">
-            <strong id="stat-total-docs">6</strong>
-            <span>Free Prep PDFs</span>
-          </div>
-          <div class="stat-box">
-            <strong id="stat-total-videos">6</strong>
-            <span>Featured Videos</span>
-          </div>
-        </div>
-        <div class="channel-mini-strip">
-          <a class="channel-pill" href="#dispatch-board">
-            <small>CHANNEL 01 // PRIMARY</small>
-            <strong>AI Jobs Station →</strong>
-          </a>
-          <a class="channel-pill blue" href="explainer.html">
-            <small>CHANNEL 02 // VISUAL</small>
-            <strong>Better Explainer →</strong>
-          </a>
-        </div>
-      </aside>
-    </div>
-  </section>
-
-  <!-- LIVE DAILY JOBS DEPARTURE BOARD -->
-  <section id="dispatch-board" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label">PLATFORM 01 // DAILY HIRING RADAR</div>
-          <h2 class="section-title">Today's Verified Job Dispatches</h2>
-        </div>
-        <div class="filter-group" aria-label="Date filter">
-          <button class="filter-btn active" data-date="ALL">All Active</button>
-          <button class="filter-btn" data-date="TODAY">Today's Drop Only</button>
-        </div>
-      </div>
-
-      <div class="board-controls">
-        <input
-          id="job-search"
-          class="search-input"
-          type="search"
-          placeholder="Search company, role, batch (e.g. 2026, TCS, Noida, Reel #142)..."
-          aria-label="Search jobs"
-        />
-        <div class="filter-group" aria-label="Category filters">
-          <button class="filter-btn active" data-cat="ALL">All</button>
-          <button class="filter-btn" data-cat="AI &amp; ML">AI &amp; ML</button>
-          <button class="filter-btn" data-cat="Fresher / 2025-27">Fresher</button>
-          <button class="filter-btn" data-cat="Software Dev">Software Dev</button>
-          <button class="filter-btn" data-cat="Internship">Internships</button>
-          <button class="filter-btn" data-cat="Data &amp; Cloud">Data &amp; Cloud</button>
-        </div>
-      </div>
-
-      <div id="jobs-board" class="dispatch-board" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <!-- FEATURED PREP VAULT -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label">PLATFORM 02 // PREPARATION MATERIALS</div>
-          <h2 class="section-title">Free Prep Dossiers &amp; PDFs</h2>
-        </div>
-        <a class="btn btn-light" href="prep.html">View All 6+ Prep Guides →</a>
-      </div>
-      <div id="featured-prep-grid" class="dossier-grid"></div>
-    </div>
-  </section>
-
-  <!-- AI JOBS STATION VIDEOS & REELS -->
-  <section id="reels" class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label">AI JOBS STATION // INSTAGRAM &amp; YOUTUBE</div>
-          <h2 class="section-title">Latest Hiring Reels &amp; Teardowns</h2>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-light btn-sm" href="https://instagram.com/" target="_blank" rel="noopener">Follow Instagram ↗</a>
-          <a class="btn btn-dark btn-sm" href="https://youtube.com/" target="_blank" rel="noopener">Subscribe YouTube ↗</a>
-        </div>
-      </div>
-      <div id="ai-jobs-videos" class="video-grid"></div>
-    </div>
-  </section>
-
-  <!-- BETTER EXPLAINER BLUEPRINT BAND -->
-  <section class="blueprint-band">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label" style="color:var(--lime);">SISTER CHANNEL // VISUAL SCIENCE &amp; TECH</div>
-          <h2 class="section-title" style="color:#fff;">Better Explainer — How Things Actually Work</h2>
-        </div>
-        <a class="btn btn-cobalt" href="explainer.html">Explore Better Explainer Hub →</a>
-      </div>
-      <div id="explainer-videos" class="video-grid"></div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <strong style="font-family:var(--font-display);font-size:20px;display:block;">AI Jobs Station × Better Explainer</strong>
-          <p style="margin:6px 0 0;color:#BFB9AA;max-width:460px;font-size:14px;">
-            Built for students, freshers, and curious builders. Updated daily with verified off-campus links, printable prep dossiers, and visual explainers.
+          <h1>Daily verified job links, prep PDFs, and clear tech explainers.</h1>
+          <p>
+            Everything shared on <strong>AI Jobs Station</strong> and <strong>Better Explainer</strong> organized in one clean place. Find today's direct application links and download free preparation materials.
           </p>
-        </div>
-        <div class="footer-links">
-          <a href="index.html">Daily Jobs</a>
-          <a href="prep.html">Prep Vault</a>
-          <a href="explainer.html">Better Explainer</a>
-          <a href="https://github.com/pglushivu15" target="_blank" rel="noopener">GitHub</a>
-          <button id="open-creator-modal" type="button">Creator Quick-Add Tool</button>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#daily-jobs">Browse Daily Jobs</a>
+            <a class="btn btn-secondary" href="prep.html">Download Prep PDFs</a>
+            <a class="btn btn-secondary" href="explainer.html">Better Explainer Videos</a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <strong id="stat-jobs">—</strong>
+              <span>Active Job Apply Links</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-pdfs">—</strong>
+              <span>Downloadable Prep Guides</span>
+            </div>
+            <div class="stat-item">
+              <strong id="stat-videos">—</strong>
+              <span>Featured Reels &amp; Videos</span>
+            </div>
+          </div>
         </div>
       </div>
-      <div style="font-family:var(--font-mono);font-size:11px;color:#9B9588;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
-        <span>© 2026 AI JOBS STATION × BETTER EXPLAINER</span>
-        <span>HOSTED ON GITHUB PAGES • ZERO TRACKERS</span>
+    </section>
+
+    <!-- DAILY JOBS SECTION -->
+    <section id="daily-jobs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Daily Job Apply Links</h2>
+            <p>Direct official career portals shared on AI Jobs Station.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <input
+            id="job-search"
+            class="search-box"
+            type="search"
+            placeholder="Search by role, company, batch, or location..."
+            aria-label="Search jobs"
+          />
+          <div class="chip-group" aria-label="Filter jobs by category">
+            <button class="filter-chip active" data-job-cat="ALL">All</button>
+            <button class="filter-chip" data-job-cat="AI &amp; ML">AI &amp; ML</button>
+            <button class="filter-chip" data-job-cat="Fresher">Fresher</button>
+            <button class="filter-chip" data-job-cat="Software Dev">Software Dev</button>
+            <button class="filter-chip" data-job-cat="Internship">Internships</button>
+          </div>
+        </div>
+
+        <div id="jobs-list" class="job-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PREP MATERIALS PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Preparation Materials &amp; PDFs</h2>
+            <p>View or download curated study guides and resume templates.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="prep.html">See All Materials →</a>
+        </div>
+        <div id="featured-pdf-grid" class="card-grid"></div>
+      </div>
+    </section>
+
+    <!-- AI JOBS STATION VIDEOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>AI Jobs Station — Latest Reels &amp; Videos</h2>
+            <p>Short breakdowns of active drives, resume fixes, and off-campus tips.</p>
+          </div>
+        </div>
+        <div id="ai-jobs-videos" class="card-grid two-col"></div>
+      </div>
+    </section>
+
+    <!-- BETTER EXPLAINER PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Better Explainer — Visual Tech Breakdowns</h2>
+            <p>Complex AI and engineering topics explained simply on YouTube &amp; Instagram.</p>
+          </div>
+          <a class="btn btn-indigo btn-sm" href="explainer.html">Explore Better Explainer →</a>
+        </div>
+        <div id="explainer-preview-videos" class="card-grid two-col"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 AI Jobs Station &amp; Better Explainer</span>
+      <div class="footer-links">
+        <a href="index.html">Daily Jobs</a>
+        <a href="prep.html">Prep PDFs</a>
+        <a href="explainer.html">Better Explainer</a>
       </div>
     </div>
   </footer>
 
-  <!-- PREP TIP MODAL -->
-  <div id="prep-tip-modal" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal-box">
-      <div class="modal-head">
-        <strong id="tip-modal-title" style="font-family:var(--font-display);font-size:18px;">Station Briefing</strong>
-        <button class="close-btn" data-close-modal>ESC ✕</button>
-      </div>
-      <div id="tip-modal-body"></div>
-    </div>
-  </div>
-
-  <!-- CREATOR QUICK-ADD HELPER MODAL -->
-  <div id="creator-modal" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal-box">
-      <div class="modal-head">
-        <strong style="font-family:var(--font-display);font-size:18px;">Creator Quick-Add — Daily Job Generator</strong>
-        <button class="close-btn" data-close-modal>ESC ✕</button>
-      </div>
-      <p style="font-size:13px;margin:0 0 12px;color:var(--muted);">
-        Fill in today's job link, click Generate, and paste the copied snippet into <code>data/site-data.js</code> on GitHub.
-      </p>
-      <div class="form-grid">
-        <input id="cj-title" placeholder="Role Title (e.g. AI Intern)" />
-        <input id="cj-company" placeholder="Company (e.g. Google)" />
-        <input id="cj-loc" placeholder="Location (e.g. Noida / Remote)" />
-        <input id="cj-batch" placeholder="Batch (e.g. 2025 / 2026)" />
-        <input id="cj-ctc" placeholder="CTC / Stipend (e.g. ₹8 LPA)" />
-        <select id="cj-cat">
-          <option>AI &amp; ML</option>
-          <option>Fresher / 2025-27</option>
-          <option>Software Dev</option>
-          <option>Internship</option>
-          <option>Data &amp; Cloud</option>
-        </select>
-        <input id="cj-reel" placeholder="Reel Ref (e.g. Reel #143)" />
-        <input id="cj-tags" placeholder="Tags comma-separated (Python, LLMs)" />
-        <input id="cj-url" style="grid-column:1/-1;" placeholder="Official Apply URL (https://...)" />
-        <textarea id="cj-tip" style="grid-column:1/-1;" rows="2" placeholder="1-line interview prep tip"></textarea>
-      </div>
-      <button id="generate-job-snippet" class="btn btn-primary btn-sm" type="button">Generate &amp; Copy JSON Snippet</button>
-      <pre id="snippet-output" class="code-output">// Your ready-to-paste job object will appear here...</pre>
-    </div>
-  </div>
-
-  <script src="data/site-data.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/guest.js"></script>
 </body>
 </html>

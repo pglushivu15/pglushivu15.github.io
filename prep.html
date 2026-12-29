@@ -3,95 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prep Vault (PDFs &amp; Roadmaps) — AI Jobs Station</title>
+  <title>Prep PDFs &amp; Study Materials — AI Jobs Station</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
 
   <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-lockup" href="index.html">
-        <div class="brand-mark">AJS</div>
-        <div class="brand-text">
-          <strong>AI Jobs Station</strong>
-          <span>Preparation Vault</span>
-        </div>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-icon">AJ</span>
+        <span>
+          <span class="brand-name">AI Jobs Station</span>
+          <span class="brand-sub">Preparation Library</span>
+        </span>
       </a>
       <nav class="nav-links">
         <a class="nav-link" href="index.html">Daily Jobs</a>
-        <a class="nav-link active" href="prep.html">Prep Vault (PDFs)</a>
-        <a class="nav-link nav-explainer" href="explainer.html">Better Explainer ↗</a>
+        <a class="nav-link active" href="prep.html">Prep PDFs</a>
+        <a class="nav-link" href="explainer.html">Better Explainer</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <div class="kicker-row">
-        <span class="chip chip-signal">PDFs • ROADMAPS • CHEATSHEETS</span>
-        <span class="chip chip-live">100% FREE DOWNLOADS</span>
-      </div>
-      <h1>The Interview &amp; AI <span class="highlight-signal">Prep Vault</span>.</h1>
-      <p class="hero-lead">
-        Every resume blueprint, DSA pattern sheet, SQL pack, and AI/LLM interview dossier mentioned in our Instagram Reels and YouTube videos — organized and printable as PDF.
-      </p>
-      <div class="filter-group" aria-label="Filter prep materials">
-        <button class="filter-btn active" data-doc-cat="ALL">All Materials</button>
-        <button class="filter-btn" data-doc-cat="Resume &amp; ATS">Resume &amp; ATS</button>
-        <button class="filter-btn" data-doc-cat="DSA &amp; Coding">DSA &amp; Coding</button>
-        <button class="filter-btn" data-doc-cat="AI &amp; Prompt Eng">AI &amp; Prompt Eng</button>
-        <button class="filter-btn" data-doc-cat="HR &amp; Aptitude">HR &amp; Aptitude</button>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div id="full-prep-grid" class="dossier-grid"></div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE PRE-APPLY CHECKLIST -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label">INTERACTIVE TRACKER // SAVED IN YOUR BROWSER</div>
-          <h2 class="section-title">Daily Off-Campus Readiness Checklist</h2>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="pill-row">
+            <span class="pill pill-blue">Free Downloads</span>
+            <span class="pill">View &amp; Download Only</span>
+          </div>
+          <h1>Preparation PDFs &amp; Interview Guides</h1>
+          <p>
+            Every resume checklist, DSA pattern sheet, and AI interview guide shared on AI Jobs Station. Click any card below to view or download.
+          </p>
+          <div class="chip-group" aria-label="Filter preparation PDFs">
+            <button class="filter-chip active" data-pdf-cat="ALL">All Materials</button>
+            <button class="filter-chip" data-pdf-cat="Resume &amp; ATS">Resume &amp; ATS</button>
+            <button class="filter-chip" data-pdf-cat="DSA &amp; Coding">DSA &amp; Coding</button>
+            <button class="filter-chip" data-pdf-cat="AI &amp; Prompt Eng">AI &amp; Prompt Eng</button>
+            <button class="filter-chip" data-pdf-cat="HR &amp; Aptitude">HR &amp; Aptitude</button>
+          </div>
         </div>
       </div>
-      <div class="dossier-card" style="max-width:780px;">
-        <label style="display:flex;gap:12px;align-items:flex-start;cursor:pointer;">
-          <input type="checkbox" data-prep-check="ats" style="margin-top:4px;transform:scale(1.2);" />
-          <span><strong>ATS Resume Verified:</strong> Single-column PDF, 1 page, clickable GitHub + LinkedIn + Portfolio links.</span>
-        </label>
-        <label style="display:flex;gap:12px;align-items:flex-start;cursor:pointer;">
-          <input type="checkbox" data-prep-check="projects" style="margin-top:4px;transform:scale(1.2);" />
-          <span><strong>2+ Deployed Projects Live:</strong> At least one AI/automation or full-stack project with README + live URL.</span>
-        </label>
-        <label style="display:flex;gap:12px;align-items:flex-start;cursor:pointer;">
-          <input type="checkbox" data-prep-check="dsa" style="margin-top:4px;transform:scale(1.2);" />
-          <span><strong>DSA &amp; SQL Warmup Done:</strong> Reviewed sliding window, hashmaps, and SQL joins before OA links expire.</span>
-        </label>
-        <label style="display:flex;gap:12px;align-items:flex-start;cursor:pointer;">
-          <input type="checkbox" data-prep-check="referral" style="margin-top:4px;transform:scale(1.2);" />
-          <span><strong>Referral DM Sent:</strong> Messaged 3 engineers at the target company with Role ID + 2-line pitch.</span>
-        </label>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="full-pdf-grid" class="card-grid"></div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--font-mono);font-size:12px;">
-      <span>AI JOBS STATION // PREP VAULT</span>
-      <a href="index.html">← Back to Today's Job Dispatches</a>
+    <div class="container footer-inner">
+      <span>© 2026 AI Jobs Station</span>
+      <div class="footer-links">
+        <a href="index.html">← Back to Daily Jobs</a>
+        <a href="explainer.html">Better Explainer</a>
+      </div>
     </div>
   </footer>
 
-  <script src="data/site-data.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/guest.js"></script>
 </body>
 </html>

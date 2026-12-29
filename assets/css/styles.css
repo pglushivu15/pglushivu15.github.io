@@ -138,6 +138,44 @@ a { color: inherit; }
   border: 1px solid var(--border);
 }
 
+.social-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 4px;
+}
+
+.social-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: inline-grid;
+  place-items: center;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.social-icon-btn svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+.social-icon-btn.ig:hover {
+  color: #E1306C;
+  border-color: #FBCFE8;
+  background: #FDF2F8;
+}
+
+.social-icon-btn.yt:hover {
+  color: #FF0000;
+  border-color: #FECACA;
+  background: #FEF2F2;
+}
+
 /* --- HERO --- */
 .hero {
   padding: 52px 0 36px;

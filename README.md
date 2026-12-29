@@ -1,14 +1,7 @@
-# AI Jobs Station × Better Explainer — Official Hub
+# AI Jobs Station & Better Explainer — Official Hub
 
-Consolidated static website for **AI Jobs Station** (daily job apply links, interview prep PDFs, hiring reels) and **Better Explainer** (visual AI & engineering explainers on YouTube & Instagram).
+Clean, mobile-first public hub for **AI Jobs Station** (daily job apply links, downloadable prep PDFs, hiring reels) and **Better Explainer** (visual tech & AI breakdowns).
 
-## How to Update Daily (Takes 30 Seconds)
-1. Open [`data/site-data.js`](data/site-data.js) right on GitHub and click the **Edit (pencil)** icon.
-2. Add your newest job apply link to the top of `jobs: [...]` (or use the **Creator Quick-Add Tool** link in the website footer to auto-generate the JSON snippet!).
-3. To upload real PDF files, drop them into `assets/docs/` and point `fileUrl` to `assets/docs/your-file.pdf`.
-4. Commit the change — GitHub Pages automatically updates your live site within ~30–60 seconds.
-
-## Pages Included
-- `index.html` — Live Daily Jobs Departure Board, search/filters, saved apply list, Prep Vault preview, and dual-channel video shelves.
-- `prep.html` — Full Preparation Vault (PDFs, roadmaps, cheatsheets) + browser-saved Off-Campus Readiness Checklist.
-- `explainer.html` — Dedicated Cobalt Blueprint showcase for **Better Explainer**.
+## Guest View vs. Admin View
+- **Public Guest View:** `https://pglushivu15.github.io/` (`index.html`, `prep.html`, `explainer.html`) — read-only view where visitors browse daily job links, watch videos, and download prep PDFs. Zero admin links are exposed.
+- **Private Admin Portal:** `https://pglushivu15.github.io/studio-admin.html` — hidden login page for the owner to publish daily jobs, upload real PDF files to `assets/pdfs/`, and manage videos directly to GitHub Pages.

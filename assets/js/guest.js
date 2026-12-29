@@ -58,9 +58,12 @@
     });
 
     if (!filtered.length) {
+      const emptyMsg = !content.jobs.length
+        ? "Today's verified job links are being updated. Check back shortly or follow @your.job_destination on Instagram for instant alerts."
+        : "No matching job openings found. Try clearing your search or selecting All.";
       container.innerHTML = `
         <div class="clean-card" style="text-align:center; padding:32px;">
-          <p style="margin:0; color:var(--text-muted);">No matching job openings found. Try clearing your search or selecting All.</p>
+          <p style="margin:0; color:var(--text-muted);">${emptyMsg}</p>
         </div>`;
       return;
     }

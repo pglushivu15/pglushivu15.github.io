@@ -198,10 +198,20 @@
     });
   }
 
+  function hydrateSocialLinks() {
+    if (!content || !content.brand || !content.brand.socials) return;
+    const socials = content.brand.socials;
+    document.querySelectorAll("[data-social]").forEach((el) => {
+      const key = el.dataset.social;
+      if (socials[key]) el.href = socials[key];
+    });
+  }
+
   async function init() {
     try {
       const res = await fetch(`data/content.json?v=${Date.now()}`, { cache: "no-store" });
       content = await res.json();
+      hydrateSocialLinks();
       renderStats();
       renderJobs();
       renderPdfs("featured-pdf-grid", 3);

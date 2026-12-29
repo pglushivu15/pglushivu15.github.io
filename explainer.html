@@ -3,70 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Better Explainer — Visual AI, Tech &amp; Engineering Breakdowns</title>
+  <title>Better Explainer — Visual AI &amp; Tech Breakdowns</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-<body class="theme-blueprint">
+<body>
 
   <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand-lockup" href="index.html">
-        <div class="brand-mark">BE</div>
-        <div class="brand-text">
-          <strong>Better Explainer</strong>
-          <span>Part of AI Jobs Station Network</span>
-        </div>
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-icon explainer">BE</span>
+        <span>
+          <span class="brand-name">Better Explainer</span>
+          <span class="brand-sub">Part of AI Jobs Station Hub</span>
+        </span>
       </a>
       <nav class="nav-links">
-        <a class="nav-link" href="index.html">← AI Jobs Station</a>
-        <a class="nav-link" href="prep.html">Prep Vault</a>
+        <a class="nav-link" href="index.html">Daily Jobs</a>
+        <a class="nav-link" href="prep.html">Prep PDFs</a>
         <a class="nav-link active" href="explainer.html">Better Explainer</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero" style="border-bottom:1px solid rgba(154,189,255,0.28);">
-    <div class="container">
-      <div class="kicker-row">
-        <span class="chip chip-cobalt" style="border-color:#9ABDFF;">CHANNEL 02 // BLUEPRINT MODE</span>
-        <span class="chip" style="background:rgba(255,255,255,0.08);color:#fff;border-color:#9ABDFF;">YOUTUBE + INSTAGRAM REELS</span>
-      </div>
-      <h1 style="color:#fff;">
-        Complex tech &amp; AI systems, <span style="color:var(--lime);">visually decoded</span>.
-      </h1>
-      <p class="hero-lead" style="color:#C9DAFF;">
-        No 40-minute textbook lectures. <strong>Better Explainer</strong> turns AI agents, subsea internet cables, EV motors, and real-world engineering into crisp 3D &amp; motion breakdowns you remember forever.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-cobalt" style="border-color:#9ABDFF;" href="https://youtube.com/" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-        <a class="btn btn-light" href="https://instagram.com/" target="_blank" rel="noopener">Follow on Instagram ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-label" style="color:var(--lime);">CURATED EPISODES</div>
-          <h2 class="section-title" style="color:#fff;">Featured Visual Explainers</h2>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="pill-row">
+            <span class="pill pill-indigo">Better Explainer</span>
+            <span class="pill">YouTube &amp; Instagram</span>
+          </div>
+          <h1>Complex AI &amp; engineering, explained clearly.</h1>
+          <p>
+            Short, visual breakdowns of how AI agents, internet infrastructure, and modern technology actually work — without unnecessary jargon.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-indigo" href="https://youtube.com/" target="_blank" rel="noopener noreferrer">YouTube Channel ↗</a>
+            <a class="btn btn-secondary" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram Page ↗</a>
+          </div>
         </div>
       </div>
-      <div id="explainer-page-videos" class="video-grid"></div>
-    </div>
-  </section>
+    </section>
 
-  <footer class="site-footer" style="border-top:1px solid rgba(154,189,255,0.28);">
-    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--font-mono);font-size:12px;">
-      <span>BETTER EXPLAINER × AI JOBS STATION</span>
-      <a href="index.html">Switch to Daily Job Dispatches →</a>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Visual Explainers</h2>
+            <p>Latest episodes from Better Explainer.</p>
+          </div>
+        </div>
+        <div id="explainer-all-videos" class="card-grid two-col"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Better Explainer &amp; AI Jobs Station</span>
+      <div class="footer-links">
+        <a href="index.html">Daily Jobs</a>
+        <a href="prep.html">Prep PDFs</a>
+      </div>
     </div>
   </footer>
 
-  <script src="data/site-data.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/guest.js"></script>
 </body>
 </html>

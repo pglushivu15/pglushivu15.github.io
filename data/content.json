@@ -1,0 +1,131 @@
+{
+  "brand": {
+    "name": "AI Jobs Station",
+    "sisterName": "Better Explainer",
+    "subtitle": "Daily verified job links, interview prep PDFs, and clear tech explainers.",
+    "updatedAt": "29 Dec 2026",
+    "socials": {
+      "aiJobsInstagram": "https://instagram.com/",
+      "aiJobsYoutube": "https://youtube.com/",
+      "explainerInstagram": "https://instagram.com/",
+      "explainerYoutube": "https://youtube.com/"
+    }
+  },
+  "jobs": [
+    {
+      "id": "job-101",
+      "title": "Associate AI / ML Engineer",
+      "company": "TCS Research & AI",
+      "location": "Noida / Bengaluru (Hybrid)",
+      "batch": "2025, 2026, 2027",
+      "salary": "₹7.0 – 11.5 LPA",
+      "category": "AI & ML",
+      "postedDate": "Today",
+      "applyUrl": "https://www.tcs.com/careers"
+    },
+    {
+      "id": "job-102",
+      "title": "Software Engineer — Graduate Trainee",
+      "company": "Capgemini India",
+      "location": "Pan India",
+      "batch": "2025, 2026",
+      "salary": "₹4.25 – 7.5 LPA",
+      "category": "Fresher",
+      "postedDate": "Today",
+      "applyUrl": "https://www.capgemini.com/in-en/careers/"
+    },
+    {
+      "id": "job-103",
+      "title": "Generative AI & Automation Intern",
+      "company": "Microsoft India",
+      "location": "Hyderabad / Remote",
+      "batch": "2026, 2027",
+      "salary": "₹85,000 / month",
+      "category": "Internship",
+      "postedDate": "Today",
+      "applyUrl": "https://careers.microsoft.com/"
+    },
+    {
+      "id": "job-104",
+      "title": "System Engineer & Specialist Programmer",
+      "company": "Infosys",
+      "location": "Bengaluru / Pune",
+      "batch": "2024, 2025, 2026",
+      "salary": "₹3.6 – 9.5 LPA",
+      "category": "Fresher",
+      "postedDate": "Yesterday",
+      "applyUrl": "https://www.infosys.com/careers/"
+    },
+    {
+      "id": "job-105",
+      "title": "Junior Full-Stack Developer",
+      "company": "HCLTech",
+      "location": "Noida / Chennai",
+      "batch": "2025, 2026",
+      "salary": "₹5.5 – 8.0 LPA",
+      "category": "Software Dev",
+      "postedDate": "Yesterday",
+      "applyUrl": "https://www.hcltech.com/careers"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "pdf-1",
+      "title": "ATS-Proof Tech & AI Resume Blueprint (2026)",
+      "category": "Resume & ATS",
+      "description": "Clean single-column resume structure, impact bullet formulas, and ATS keyword checklist.",
+      "fileUrl": "assets/docs/ats-resume-blueprint.html",
+      "uploadedAt": "29 Dec 2026"
+    },
+    {
+      "id": "pdf-2",
+      "title": "Top 75 DSA Patterns for Freshers",
+      "category": "DSA & Coding",
+      "description": "The 8 core coding patterns that cover 85%+ of online assessment and technical interview rounds.",
+      "fileUrl": "assets/docs/dsa-75-patterns.html",
+      "uploadedAt": "29 Dec 2026"
+    },
+    {
+      "id": "pdf-3",
+      "title": "AI & LLM Interview Master Guide",
+      "category": "AI & Prompt Eng",
+      "description": "Clear breakdown of RAG, embeddings, agents, tool calling, and real 2026 interview questions.",
+      "fileUrl": "assets/docs/ai-llm-interview-dossier.html",
+      "uploadedAt": "29 Dec 2026"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-1",
+      "channel": "AI Jobs Station",
+      "platform": "Instagram Reel",
+      "title": "5 Open AI & Fresher Off-Campus Drives (Direct Links)",
+      "description": "Eligibility, salary breakdown, and the exact resume keywords to include before applying.",
+      "url": "https://instagram.com/"
+    },
+    {
+      "id": "vid-2",
+      "channel": "AI Jobs Station",
+      "platform": "YouTube Short",
+      "title": "Why Most Fresher Resumes Get Rejected in 6 Seconds",
+      "description": "Before-and-after teardown showing how to fix ATS formatting and project bullets.",
+      "url": "https://youtube.com/"
+    },
+    {
+      "id": "vid-3",
+      "channel": "Better Explainer",
+      "platform": "YouTube Video",
+      "title": "How AI Agents Actually Work — Visual Breakdown",
+      "description": "No jargon: see how tool calling, memory loops, and reasoning work step by step.",
+      "url": "https://youtube.com/"
+    },
+    {
+      "id": "vid-4",
+      "channel": "Better Explainer",
+      "platform": "Instagram Reel",
+      "title": "How One Message Travels Across the Planet in 80ms",
+      "description": "Subsea cables, DNS routing, and packet switching explained clearly in 60 seconds.",
+      "url": "https://instagram.com/"
+    }
+  ]
+}

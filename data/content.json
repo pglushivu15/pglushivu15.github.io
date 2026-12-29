@@ -13,17 +13,6 @@
   },
   "jobs": [
     {
-      "id": "job-1798504925679",
-      "title": "Shivam Test",
-      "company": "Shivam Test",
-      "applyUrl": "https://chatgpt.com/c/6b32fe87-abdc-83ee-b42a-5aa3f059cf62",
-      "category": "Fresher",
-      "location": "Shivam Test",
-      "batch": "Shivam Test",
-      "salary": "Shivam Test",
-      "postedDate": "Today"
-    },
-    {
       "id": "job-101",
       "title": "Associate AI / ML Engineer",
       "company": "TCS Research & AI",

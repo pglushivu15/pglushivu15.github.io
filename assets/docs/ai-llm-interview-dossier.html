@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI &amp; LLM Interview Master Dossier — AI Jobs Station</title>
+  <style>
+    :root { --paper: #F4F0E8; --ink: #121210; --accent: #1B4DFF; }
+    body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; padding: 32px 20px; }
+    .sheet { max-width: 820px; margin: 0 auto; background: #FFFDF8; border: 2px solid var(--ink); padding: 40px; box-shadow: 8px 8px 0 var(--ink); }
+    .top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 24px; gap: 12px; flex-wrap: wrap; }
+    .badge { font-family: monospace; font-size: 12px; font-weight: 700; background: var(--accent); color: #fff; padding: 4px 10px; }
+    .btn { font-family: monospace; font-weight: 700; background: var(--ink); color: #fff; border: none; padding: 10px 16px; cursor: pointer; text-decoration: none; }
+    h2 { font-size: 18px; margin-top: 24px; border-left: 4px solid var(--accent); padding-left: 10px; }
+    @media print { .no-print { display: none; } body { background: #fff; padding: 0; } .sheet { box-shadow: none; border: none; } }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="top">
+      <span class="badge">AI JOBS STATION // DOSSIER DOC-03</span>
+      <div class="no-print" style="display:flex;gap:8px;">
+        <button class="btn" onclick="window.print()">Save / Print as PDF</button>
+        <a class="btn" style="background:#fff;color:#121210;border:1.5px solid #121210;" href="../../prep.html">← Back to Prep Vault</a>
+      </div>
+    </div>
+    <h1>AI &amp; LLM Interview Master Dossier (2026)</h1>
+    <p>High-frequency concepts tested in Associate AI Engineer, GenAI Intern, and Prompt/Eval interviews.</p>
+    <h2>1. RAG vs. Fine-Tuning</h2>
+    <p><strong>RAG (Retrieval-Augmented Generation)</strong> injects up-to-date external knowledge at query time using embeddings + vector search (best for dynamic docs, lower cost, citations). <strong>Fine-tuning</strong> updates model weights (best for consistent tone, domain format, or specialized behavior).</p>
+    <h2>2. Chunking &amp; Retrieval Quality</h2>
+    <ul>
+      <li>Use semantic or recursive chunking (300–600 tokens with 10–15% overlap).</li>
+      <li>Combine <strong>Hybrid Search</strong> (BM25 keyword + dense vector) + a Cross-Encoder reranker to boost precision.</li>
+    </ul>
+    <h2>3. Agentic Workflows &amp; Tool Calling</h2>
+    <ul>
+      <li>Explain the ReAct loop: Thought → Tool Call (JSON schema) → Observation → Final Answer.</li>
+      <li>Know guardrails: max step limits, input validation, deterministic evals, and fallback handling.</li>
+    </ul>
+  </div>
+</body>
+</html>

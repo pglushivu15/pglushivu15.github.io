@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin Portal — AI Jobs Station</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- VIEW 1: ADMIN LOGIN -->
+  <section id="login-view" class="auth-wrap">
+    <div class="auth-card">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px;">
+        <span class="brand-icon">AJ</span>
+        <div>
+          <strong style="display:block;font-size:16px;">Admin Sign In</strong>
+          <span style="font-size:12px;color:var(--text-muted);">AI Jobs Station Publishing Portal</span>
+        </div>
+      </div>
+
+      <div id="login-error" class="alert alert-error" style="display:none;"></div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="admin-username">Username</label>
+          <input id="admin-username" type="text" autocomplete="username" placeholder="Enter your username" required />
+        </div>
+        <div class="field">
+          <label for="admin-password">Password</label>
+          <input id="admin-password" type="password" autocomplete="current-password" placeholder="Enter your password" required />
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;margin-top:6px;">Sign In to Dashboard</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- VIEW 2: ADMIN DASHBOARD (HIDDEN UNTIL LOGGED IN) -->
+  <div id="dashboard-view" style="display:none;">
+    <header class="site-header">
+      <div class="container nav-bar">
+        <div class="brand">
+          <span class="brand-icon">AJ</span>
+          <span>
+            <span class="brand-name">Admin Dashboard</span>
+            <span class="brand-sub">AI Jobs Station &amp; Better Explainer</span>
+          </span>
+        </div>
+        <div class="nav-links">
+          <a class="btn btn-secondary btn-sm" href="index.html" target="_blank" rel="noopener noreferrer">View Public Site ↗</a>
+          <button id="logout-btn" class="btn btn-danger btn-sm" type="button">Sign Out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div id="token-warning" class="alert alert-info" style="display:none;">
+          <strong>One-time setup needed for live publishing:</strong> Go to the <strong>Publishing Setup</strong> tab and paste your GitHub Fine-Grained Token (scoped only to <code>pglushivu15.github.io</code>) so your jobs and PDFs publish directly to the live public site.
+        </div>
+
+        <div id="status-banner" class="alert" style="display:none;"></div>
+
+        <div class="admin-tabs" role="tablist">
+          <button class="admin-tab active" data-tab="jobs-panel" type="button">Publish Job Link</button>
+          <button class="admin-tab" data-tab="pdfs-panel" type="button">Upload PDF / Material</button>
+          <button class="admin-tab" data-tab="videos-panel" type="button">Manage Videos</button>
+          <button class="admin-tab" data-tab="settings-panel" type="button">Publishing Setup</button>
+        </div>
+
+        <!-- TAB 1: PUBLISH JOB -->
+        <section id="jobs-panel" class="tab-panel">
+          <div class="clean-card" style="margin-bottom:24px;">
+            <div>
+              <h2 style="margin:0 0 4px;font-size:19px;">Add a New Daily Job</h2>
+              <p style="margin:0 0 18px;font-size:14px;color:var(--text-muted);">Publishes directly to your public Guest View.</p>
+
+              <form id="add-job-form">
+                <div class="form-two-col">
+                  <div class="field">
+                    <label for="j-title">Job Title *</label>
+                    <input id="j-title" type="text" placeholder="e.g. Associate AI Engineer" required />
+                  </div>
+                  <div class="field">
+                    <label for="j-company">Company Name *</label>
+                    <input id="j-company" type="text" placeholder="e.g. Google / TCS / Infosys" required />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="j-url">Application Link *</label>
+                  <input id="j-url" type="url" placeholder="https://careers.company.com/..." required />
+                </div>
+
+                <div class="form-two-col">
+                  <div class="field">
+                    <label for="j-category">Category</label>
+                    <select id="j-category">
+                      <option>AI &amp; ML</option>
+                      <option>Fresher</option>
+                      <option>Software Dev</option>
+                      <option>Internship</option>
+                      <option>Data &amp; Cloud</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="j-location">Location (optional)</label>
+                    <input id="j-location" type="text" placeholder="e.g. Bengaluru / Remote" />
+                  </div>
+                </div>
+
+                <div class="form-two-col">
+                  <div class="field">
+                    <label for="j-batch">Batch / Eligibility (optional)</label>
+                    <input id="j-batch" type="text" placeholder="e.g. 2025, 2026" />
+                  </div>
+                  <div class="field">
+                    <label for="j-salary">CTC / Stipend (optional)</label>
+                    <input id="j-salary" type="text" placeholder="e.g. ₹8 – 12 LPA" />
+                  </div>
+                </div>
+
+                <button id="publish-job-btn" class="btn btn-primary" type="submit">Publish Job Live</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <h2>Currently Published Jobs</h2>
+              <p>Manage or remove existing public job listings.</p>
+            </div>
+          </div>
+          <div id="admin-jobs-list" class="job-list"></div>
+        </section>
+
+        <!-- TAB 2: UPLOAD PDF -->
+        <section id="pdfs-panel" class="tab-panel" style="display:none;">
+          <div class="clean-card" style="margin-bottom:24px;">
+            <div>
+              <h2 style="margin:0 0 4px;font-size:19px;">Upload PDF or Prep Material</h2>
+              <p style="margin:0 0 18px;font-size:14px;color:var(--text-muted);">Only you can upload here. Guests will only see a View / Download button.</p>
+
+              <form id="upload-pdf-form">
+                <div class="form-two-col">
+                  <div class="field">
+                    <label for="p-title">Document Title *</label>
+                    <input id="p-title" type="text" placeholder="e.g. Top 50 Python AI Questions" required />
+                  </div>
+                  <div class="field">
+                    <label for="p-category">Category</label>
+                    <select id="p-category">
+                      <option>Resume &amp; ATS</option>
+                      <option>DSA &amp; Coding</option>
+                      <option>AI &amp; Prompt Eng</option>
+                      <option>HR &amp; Aptitude</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="p-desc">Short Description *</label>
+                  <textarea id="p-desc" rows="2" placeholder="What will users learn from this PDF?" required></textarea>
+                </div>
+
+                <div class="field">
+                  <label for="p-file">Select PDF / File from Computer * (Max 25 MB recommended)</label>
+                  <input id="p-file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.doc,.docx" required />
+                </div>
+
+                <button id="upload-pdf-btn" class="btn btn-primary" type="submit">Upload &amp; Publish PDF</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <h2>Published Prep Materials</h2>
+              <p>Files currently downloadable by guests.</p>
+            </div>
+          </div>
+          <div id="admin-pdfs-list" class="job-list"></div>
+        </section>
+
+        <!-- TAB 3: MANAGE VIDEOS -->
+        <section id="videos-panel" class="tab-panel" style="display:none;">
+          <div class="clean-card" style="margin-bottom:24px;">
+            <div>
+              <h2 style="margin:0 0 4px;font-size:19px;">Add Reel or YouTube Video</h2>
+              <p style="margin:0 0 18px;font-size:14px;color:var(--text-muted);">Publish to either AI Jobs Station or Better Explainer.</p>
+
+              <form id="add-video-form">
+                <div class="form-two-col">
+                  <div class="field">
+                    <label for="v-channel">Channel</label>
+                    <select id="v-channel">
+                      <option>AI Jobs Station</option>
+                      <option>Better Explainer</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="v-platform">Platform</label>
+                    <select id="v-platform">
+                      <option>Instagram Reel</option>
+                      <option>YouTube Short</option>
+                      <option>YouTube Video</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="v-title">Video Title *</label>
+                  <input id="v-title" type="text" placeholder="e.g. 5 Fresh AI Jobs Open This Week" required />
+                </div>
+
+                <div class="field">
+                  <label for="v-url">Instagram / YouTube Link *</label>
+                  <input id="v-url" type="url" placeholder="https://instagram.com/reel/... or https://youtube.com/..." required />
+                </div>
+
+                <div class="field">
+                  <label for="v-desc">Short Summary *</label>
+                  <textarea id="v-desc" rows="2" placeholder="One-line summary of the video" required></textarea>
+                </div>
+
+                <button id="publish-video-btn" class="btn btn-primary" type="submit">Publish Video Link</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <h2>Published Videos</h2>
+            </div>
+          </div>
+          <div id="admin-videos-list" class="job-list"></div>
+        </section>
+
+        <!-- TAB 4: PUBLISHING SETTINGS -->
+        <section id="settings-panel" class="tab-panel" style="display:none;">
+          <div class="clean-card" style="max-width:640px;">
+            <div>
+              <h2 style="margin:0 0 6px;font-size:19px;">GitHub Direct Publishing Setup</h2>
+              <p style="margin:0 0 16px;font-size:14px;color:var(--text-secondary);">
+                Your token is saved <strong>only in your own browser</strong> and is never uploaded to GitHub. Nobody can publish jobs or upload PDFs without it.
+              </p>
+
+              <ol style="font-size:13.5px;color:var(--text-secondary);padding-left:18px;margin-bottom:18px;">
+                <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:600;">GitHub Fine-Grained Token Settings ↗</a></li>
+                <li>Under <strong>Repository access</strong>, select <strong>Only select repositories</strong> → choose <code>pglushivu15.github.io</code>.</li>
+                <li>Under <strong>Repository permissions → Contents</strong>, choose <strong>Read and write</strong>, then click <strong>Generate token</strong> and paste it below.</li>
+              </ol>
+
+              <form id="token-form">
+                <div class="field">
+                  <label for="gh-token">GitHub Personal Access Token</label>
+                  <input id="gh-token" type="password" placeholder="github_pat_..." required />
+                  <div class="field-hint">Stored locally in this browser only.</div>
+                </div>
+                <div class="btn-row">
+                  <button class="btn btn-primary btn-sm" type="submit">Save &amp; Verify Connection</button>
+                  <button id="clear-token-btn" class="btn btn-secondary btn-sm" type="button">Remove Saved Token</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

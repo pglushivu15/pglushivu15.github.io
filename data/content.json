@@ -13,59 +13,169 @@
   },
   "jobs": [
     {
-      "id": "job-101",
-      "title": "Associate AI / ML Engineer",
-      "company": "TCS Research & AI",
-      "location": "Noida / Bengaluru (Hybrid)",
-      "batch": "2025, 2026, 2027",
-      "salary": "₹7.0 – 11.5 LPA",
-      "category": "AI & ML",
-      "postedDate": "Today",
-      "applyUrl": "https://www.tcs.com/careers"
-    },
-    {
-      "id": "job-102",
-      "title": "Software Engineer — Graduate Trainee",
-      "company": "Capgemini India",
-      "location": "Pan India",
-      "batch": "2025, 2026",
-      "salary": "₹4.25 – 7.5 LPA",
-      "category": "Fresher",
-      "postedDate": "Today",
-      "applyUrl": "https://www.capgemini.com/in-en/careers/"
-    },
-    {
-      "id": "job-103",
-      "title": "Generative AI & Automation Intern",
-      "company": "Microsoft India",
-      "location": "Hyderabad / Remote",
-      "batch": "2026, 2027",
-      "salary": "₹85,000 / month",
-      "category": "Internship",
-      "postedDate": "Today",
-      "applyUrl": "https://careers.microsoft.com/"
-    },
-    {
-      "id": "job-104",
-      "title": "System Engineer & Specialist Programmer",
-      "company": "Infosys",
-      "location": "Bengaluru / Pune",
-      "batch": "2024, 2025, 2026",
-      "salary": "₹3.6 – 9.5 LPA",
-      "category": "Fresher",
-      "postedDate": "Yesterday",
-      "applyUrl": "https://www.infosys.com/careers/"
-    },
-    {
-      "id": "job-105",
-      "title": "Junior Full-Stack Developer",
-      "company": "HCLTech",
-      "location": "Noida / Chennai",
-      "batch": "2025, 2026",
-      "salary": "₹5.5 – 8.0 LPA",
+      "id": "job-201",
+      "title": "Associate Engineer",
+      "company": "ARM",
+      "location": "Bangalore",
+      "batch": "Freshers (B.E./B.Tech or Master's in CS, IS, ECE)",
+      "salary": "₹11 – 16 LPA (est.)",
       "category": "Software Dev",
-      "postedDate": "Yesterday",
-      "applyUrl": "https://www.hcltech.com/careers"
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://careers.arm.com/job/bengaluru/associate-engineer/33099/101597570352"
+    },
+    {
+      "id": "job-202",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "location": "Bangalore",
+      "batch": "0–2 yrs / Graduating by Summer 2027 (CS or related)",
+      "salary": "₹35 – 50 LPA (est.)",
+      "category": "Software Dev",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://stripe.com/careers/listing/software-engineer-new-grad/8130876"
+    },
+    {
+      "id": "job-203",
+      "title": "AI/Data Science Eng I – Databricks, SQL, Python",
+      "company": "Medtronic MiniMed",
+      "location": "Hyderabad",
+      "batch": "Entry-level / Freshers",
+      "salary": "",
+      "category": "AI & ML",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Hyderabad-Telangana-India/AI-Data-Science-Eng-I---Databricks--SQL--Python_R-802018-1"
+    },
+    {
+      "id": "job-204",
+      "title": "Data Engineer",
+      "company": "TEOCO",
+      "location": "Bangalore",
+      "batch": "Freshers (CS, Analytics, Math, Statistics, Finance)",
+      "salary": "₹4.5 – 6.5 LPA (est.)",
+      "category": "Data & Cloud",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://teoco.na.teamtailor.com/jobs/727050-data-engineer"
+    },
+    {
+      "id": "job-205",
+      "title": "Associate Statistical Programmer",
+      "company": "ICON Plc",
+      "location": "Bangalore",
+      "batch": "0–2 yrs (Bachelor's or Master's in Quantitative/Science)",
+      "salary": "₹5 – 7.5 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://careers.iconplc.com/job/associate-statistical-programmer-in-india-bangalore-jid-54850"
+    },
+    {
+      "id": "job-206",
+      "title": "Application Engineer – Drill Bits",
+      "company": "Baker Hughes",
+      "location": "Navi Mumbai",
+      "batch": "Fresh Engineering Graduate / 1–2 yrs",
+      "salary": "₹6 – 9 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR170667EXTERNALENGLOBAL/Application-Engineer-Drill-Bits"
+    },
+    {
+      "id": "job-207",
+      "title": "Research Associate – Medical Devices & Imaging",
+      "company": "Frost & Sullivan",
+      "location": "Chennai",
+      "batch": "Recent Graduates / 1–2 yrs (B.E./B.Tech, B.Sc./B.Pharm)",
+      "salary": "₹4.5 – 6.5 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 28, 2026",
+      "applyUrl": "https://frostsullivan.bamboohr.com/careers/557"
+    },
+    {
+      "id": "job-208",
+      "title": "Intern – Bachelors Software Engineering",
+      "company": "Honeywell",
+      "location": "Bangalore, Pune",
+      "batch": "2027 Batch (Enrolled in Software Eng / CS)",
+      "salary": "₹3.6 – 6 LPA (est.)",
+      "category": "Internship",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160482"
+    },
+    {
+      "id": "job-209",
+      "title": "Research Intern (PhD), Storage Systems for AI",
+      "company": "Marvell",
+      "location": "Hyderabad",
+      "batch": "PhD / MS or MTech by Research (CS, ECE, Robotics)",
+      "salary": "₹7 – 11 LPA (est.)",
+      "category": "Internship",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD---Storage-Systems-for-AI_2604256"
+    },
+    {
+      "id": "job-210",
+      "title": "Intern",
+      "company": "ICON",
+      "location": "Bangalore",
+      "batch": "Bachelor's degree in a relevant discipline",
+      "salary": "₹1.8 – 2.4 LPA (est.)",
+      "category": "Internship",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://careers.iconplc.com/job/intern-in-india-bangalore-jid-54762"
+    },
+    {
+      "id": "job-211",
+      "title": "Engineer, GQ OPS – REL Process",
+      "company": "Micron",
+      "location": "Gujarat",
+      "batch": "2025, 2026 Batch (ECE, EE, Mechanical, Materials)",
+      "salary": "₹9 – 14 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://careers.micron.com/careers/job/42982153"
+    },
+    {
+      "id": "job-212",
+      "title": "Site Reliability Engineer II",
+      "company": "Trimble",
+      "location": "Chennai",
+      "batch": "Early-career (CS, Engineering, Math, Statistics)",
+      "salary": "₹10 – 15 LPA (est.)",
+      "category": "AI & ML",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/India---Chennai/Development-and-Operations-Engineer_R56012"
+    },
+    {
+      "id": "job-213",
+      "title": "Associate Data Engineer",
+      "company": "TransUnion",
+      "location": "Pune",
+      "batch": "0–1 yrs (CS, Data Science, Physics or related)",
+      "salary": "₹6 – 9 LPA (est.)",
+      "category": "Data & Cloud",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Pune/Associate-Data-Engineer_19043016"
+    },
+    {
+      "id": "job-214",
+      "title": "Applications Engineer I",
+      "company": "Emerson",
+      "location": "Chennai",
+      "batch": "Freshers (Engineering: Mech, Instrumentation, Chem)",
+      "salary": "₹4.5 – 6 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011142"
+    },
+    {
+      "id": "job-215",
+      "title": "Associate Manager – Acquisition (CASA)",
+      "company": "IDFC First Bank",
+      "location": "Veraval",
+      "batch": "0–2 yrs (Bachelor's in any discipline)",
+      "salary": "₹3.5 – 5 LPA (est.)",
+      "category": "Fresher",
+      "postedDate": "Oct 26, 2026",
+      "applyUrl": "https://careers.idfcfirst.bank.in/in/en/job/IFBAINP230473ENIN/Associate-Manager-Acquisition-CASA"
     }
   ],
   "pdfs": [
@@ -117,7 +227,7 @@
       "platform": "YouTube Video",
       "title": "How AI Agents Actually Work — Visual Breakdown",
       "description": "No jargon: see how tool calling, memory loops, and reasoning work step by step.",
-      "url": "https://youtube.com/"
+      "url": "https://www.youtube.com/@Jobupdatestation"
     },
     {
       "id": "vid-4",
@@ -125,7 +235,7 @@
       "platform": "Instagram Reel",
       "title": "How One Message Travels Across the Planet in 80ms",
       "description": "Subsea cables, DNS routing, and packet switching explained clearly in 60 seconds.",
-      "url": "https://instagram.com/"
+      "url": "https://www.instagram.com/your.job_destination/"
     }
   ]
 }

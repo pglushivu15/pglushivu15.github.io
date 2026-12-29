@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 75 DSA Patterns Cheatsheet — AI Jobs Station</title>
+  <style>
+    :root { --paper: #F4F0E8; --ink: #121210; --accent: #FF4500; }
+    body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; padding: 32px 20px; }
+    .sheet { max-width: 820px; margin: 0 auto; background: #FFFDF8; border: 2px solid var(--ink); padding: 40px; box-shadow: 8px 8px 0 var(--ink); }
+    .top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 24px; gap: 12px; flex-wrap: wrap; }
+    .badge { font-family: monospace; font-size: 12px; font-weight: 700; background: var(--accent); color: #fff; padding: 4px 10px; }
+    .btn { font-family: monospace; font-weight: 700; background: var(--ink); color: #fff; border: none; padding: 10px 16px; cursor: pointer; text-decoration: none; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+    th, td { border: 1.5px solid var(--ink); padding: 10px; text-align: left; }
+    th { background: #F4F0E8; font-family: monospace; }
+    @media print { .no-print { display: none; } body { background: #fff; padding: 0; } .sheet { box-shadow: none; border: none; } }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="top">
+      <span class="badge">AI JOBS STATION // DOSSIER DOC-02</span>
+      <div class="no-print" style="display:flex;gap:8px;">
+        <button class="btn" onclick="window.print()">Save / Print as PDF</button>
+        <a class="btn" style="background:#fff;color:#121210;border:1.5px solid #121210;" href="../../prep.html">← Back to Prep Vault</a>
+      </div>
+    </div>
+    <h1>Top 75 Blind-Style DSA Patterns for Freshers</h1>
+    <p>Master these 8 patterns to solve 85%+ of Online Assessment (OA) and Round-1 coding problems.</p>
+    <table>
+      <thead><tr><th>Pattern</th><th>When to Recognize It</th><th>Must-Do Starter Problems</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Sliding Window</strong></td><td>Contiguous subarray / substring max, min, or length</td><td>Longest Substring Without Repeating Chars, Max Subarray Sum K</td></tr>
+        <tr><td><strong>Two Pointers</strong></td><td>Sorted array pairs, palindromes, in-place dedup</td><td>3Sum, Container With Most Water, Valid Palindrome</td></tr>
+        <tr><td><strong>Fast &amp; Slow Pointers</strong></td><td>Linked list cycle, middle element</td><td>Linked List Cycle, Find Duplicate Number</td></tr>
+        <tr><td><strong>Binary Search on Answer</strong></td><td>Minimize max / maximize min over monotonic range</td><td>Koko Eating Bananas, Search in Rotated Sorted Array</td></tr>
+        <tr><td><strong>BFS / DFS</strong></td><td>Grid islands, shortest path unweighted, tree levels</td><td>Number of Islands, Binary Tree Level Order, Clone Graph</td></tr>
+        <tr><td><strong>Heap / Priority Queue</strong></td><td>Top K elements, merge K lists, running median</td><td>Top K Frequent Elements, Kth Largest Element</td></tr>
+        <tr><td><strong>Monotonic Stack</strong></td><td>Next greater / smaller element, histogram area</td><td>Daily Temperatures, Largest Rectangle in Histogram</td></tr>
+        <tr><td><strong>1D / 2D Dynamic Prog.</strong></td><td>Choices with overlapping subproblems (count/min/max)</td><td>Climbing Stairs, House Robber, Coin Change, LCS</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

@@ -11,7 +11,173 @@
       "explainerYoutube": "https://www.youtube.com/@Jobupdatestation"
     }
   },
-  "jobs": [],
+  "jobs": [
+    {
+      "id": "job-301",
+      "title": "Administrator / Process Associate",
+      "company": "Wipro",
+      "location": "Kolkata / Mumbai / Mysore",
+      "batch": "Any Graduate / UG (Fresher, Any Passed Out Batch)",
+      "salary": "",
+      "category": "Fresher",
+      "postedDate": "28 Dec 2026",
+      "applyUrl": "https://careers.wipro.com/job/Mysore-ADMINISTRATOR-L0-IND-570016/230001-en_US/"
+    },
+    {
+      "id": "job-302",
+      "title": "Software Engineer / Associate Technical Implementation Engineer",
+      "company": "Qualys",
+      "location": "Pune",
+      "batch": "B.E / B.Tech, M.E / M.Tech, MCA (Fresher – 3 Years)",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "28 Dec 2026",
+      "applyUrl": "https://qualys.wd5.myworkdayjobs.com/Careers/job/Pune/Associate-Technical-Implementation-Engineer_R0005352"
+    },
+    {
+      "id": "job-303",
+      "title": "Junior Power Platform Developer",
+      "company": "Magna",
+      "location": "Bangalore",
+      "batch": "Bachelor's / Master's in CS or related (Fresher)",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "28 Dec 2026",
+      "applyUrl": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Junior-Power-Platform-Developer_R00247574"
+    },
+    {
+      "id": "job-304",
+      "title": "Apprentice – Associate Data Scientist (AI & Data)",
+      "company": "Red Hat",
+      "location": "Pune",
+      "batch": "B.E / B.Tech (CS, IT or related), 2026 Batch, Fresher",
+      "salary": "",
+      "category": "AI & ML",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138"
+    },
+    {
+      "id": "job-305",
+      "title": "TCS iON NQT (National Qualifier Test 2026)",
+      "company": "TCS iON",
+      "location": "PAN India",
+      "batch": "2020–2026 Batch / Pre-final & Final Year (Any Stream)",
+      "salary": "",
+      "category": "Fresher",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://www.tcsion.com/hub/national-qualifier-test/"
+    },
+    {
+      "id": "job-306",
+      "title": "Software Testing Engineer",
+      "company": "Virtusa",
+      "location": "Hyderabad",
+      "batch": "B.E / B.Tech (CS, IT or related), Fresher – 2 Years",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://www.virtusa.com/careers/job-search/global/en/job/CREQ260016/Associate"
+    },
+    {
+      "id": "job-307",
+      "title": "Catalog Specialist I",
+      "company": "Amazon",
+      "location": "Chennai",
+      "batch": "Bachelor's Degree, Any Batch, Fresher",
+      "salary": "",
+      "category": "Fresher",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://atoz.amazon/en-us/jobs/job/10620490"
+    },
+    {
+      "id": "job-308",
+      "title": "Java Developer",
+      "company": "PwC",
+      "location": "Gurugram",
+      "batch": "B.E / B.Tech / MCA / M.Tech / MBA (Fresher – 2 Years)",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Gurugram-10-C/IN-Specialist-3-Java-Developer-SAP-Advisory-Gurgaon_DB_007377-1"
+    },
+    {
+      "id": "job-309",
+      "title": "Apprentice – Technology",
+      "company": "Target",
+      "location": "Bangalore",
+      "batch": "Pursuing CS / IT / Circuit Branch Engineering, Fresher",
+      "salary": "",
+      "category": "Internship",
+      "postedDate": "27 Dec 2026",
+      "applyUrl": "https://corporate.target.com/jobs/w30/32/apprentice-technology"
+    },
+    {
+      "id": "job-310",
+      "title": "Associate Engineer – AI Services",
+      "company": "NTT Data",
+      "location": "Chennai / Thane",
+      "batch": "B.E / B.Tech (CS, IT, Engineering), Fresher (0–2 Years)",
+      "salary": "",
+      "category": "AI & ML",
+      "postedDate": "26 Dec 2026",
+      "applyUrl": "https://careers.nttdata.com/global/en/job/NTT1GLOBALR151207EXTERNALENGLOBAL/Associate-Engineer-AI-services"
+    },
+    {
+      "id": "job-311",
+      "title": "System Development Engineer",
+      "company": "Amazon",
+      "location": "Bangalore",
+      "batch": "B.E / B.Tech (CS, Engineering or related), Fresher",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "25 Dec 2026",
+      "applyUrl": "https://atoz.amazon/en-us/jobs/job/10637187"
+    },
+    {
+      "id": "job-312",
+      "title": "Technical Analyst – ETS",
+      "company": "Apple",
+      "location": "Bangalore",
+      "batch": "0–2 Years (Tech Support / Business / Data Analysis)",
+      "salary": "",
+      "category": "Data & Cloud",
+      "postedDate": "25 Dec 2026",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200702178-0321/technical-analyst-ets"
+    },
+    {
+      "id": "job-313",
+      "title": "Software Engineer",
+      "company": "Cisco",
+      "location": "Bangalore",
+      "batch": "Bachelor's / Master's Degree, Any Batch, Fresher (0 Years)",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "25 Dec 2026",
+      "applyUrl": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2034667EXTERNALENGLOBAL/Software-Engineer-004"
+    },
+    {
+      "id": "job-314",
+      "title": "Developer / Elite",
+      "company": "Wipro",
+      "location": "Bangalore",
+      "batch": "Bachelor's / Master's Degree (Any Graduates), Fresher",
+      "salary": "",
+      "category": "Software Dev",
+      "postedDate": "25 Dec 2026",
+      "applyUrl": "https://careers.wipro.com/job/Elite/226657-en_US/"
+    },
+    {
+      "id": "job-315",
+      "title": "Analyst",
+      "company": "Deloitte",
+      "location": "Hyderabad",
+      "batch": "B.Com / M.Com or CS with Internship, Fresher – 2 Years",
+      "salary": "",
+      "category": "Fresher",
+      "postedDate": "25 Dec 2026",
+      "applyUrl": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-FY27-National-Office-EH-ESC-CS-Analyst-L30-Associate-Senior-Assistant/355093"
+    }
+  ],
   "pdfs": [
     {
       "id": "pdf-1",

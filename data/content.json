@@ -5,10 +5,10 @@
     "subtitle": "Daily verified job links, interview prep PDFs, and clear tech explainers.",
     "updatedAt": "29 Dec 2026",
     "socials": {
-      "aiJobsInstagram": "https://instagram.com/",
-      "aiJobsYoutube": "https://youtube.com/",
-      "explainerInstagram": "https://instagram.com/",
-      "explainerYoutube": "https://youtube.com/"
+      "aiJobsInstagram": "https://www.instagram.com/your.job_destination/",
+      "aiJobsYoutube": "https://www.youtube.com/@Jobupdatestation",
+      "explainerInstagram": "https://www.instagram.com/your.job_destination/",
+      "explainerYoutube": "https://www.youtube.com/@Jobupdatestation"
     }
   },
   "jobs": [
@@ -101,7 +101,7 @@
       "platform": "Instagram Reel",
       "title": "5 Open AI & Fresher Off-Campus Drives (Direct Links)",
       "description": "Eligibility, salary breakdown, and the exact resume keywords to include before applying.",
-      "url": "https://instagram.com/"
+      "url": "https://www.instagram.com/your.job_destination/"
     },
     {
       "id": "vid-2",
@@ -109,7 +109,7 @@
       "platform": "YouTube Short",
       "title": "Why Most Fresher Resumes Get Rejected in 6 Seconds",
       "description": "Before-and-after teardown showing how to fix ATS formatting and project bullets.",
-      "url": "https://youtube.com/"
+      "url": "https://www.youtube.com/@Jobupdatestation"
     },
     {
       "id": "vid-3",
